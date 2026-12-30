@@ -16,7 +16,9 @@ AI can automate and reduce the time complexity in genetic analysis, but understa
 Practical exercise on GWAS.
 
 # Core Programming Skills
-* Linux command line: Running GWAS and file automation
+* Linux command line: Running GWAS tools and file automation
 * Bash Scripting: Workflow automation and batch processing
 * Python: Data manipulation, visualization, downstream analysis
 * R: Statistical analysis, visualization
+
+# 
