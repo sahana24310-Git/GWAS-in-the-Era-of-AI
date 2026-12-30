@@ -1,2 +1,6 @@
-# GWAS-in-the-Era-of-AI
-Hands-on tutorials, scripts, and workflows for running Genome-Wide Association Studies (GWAS) and integrating AI models for genomic data analysis.
+# 🧬 GWAS in the Era of AI
+
+Welcome to my learning repository! Here, I document my journey studying Genome-Wide Association Studies (GWAS) and how Artificial Intelligence and Machine Learning are transforming modern genomics.
+
+---
+#
