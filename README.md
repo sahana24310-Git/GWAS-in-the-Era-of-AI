@@ -21,4 +21,5 @@ Practical exercise on GWAS.
 * Python: Data manipulation, visualization, downstream analysis
 * R: Statistical analysis, visualization
 
-# 
+# need to contive this part to process furthur
+
